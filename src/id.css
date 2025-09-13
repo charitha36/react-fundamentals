@@ -1,0 +1,34 @@
+.Name{
+     font-size:30px;
+    color:red;
+    font-weight:bold;
+}
+.Course{
+     font-size:30px;
+    color:black;
+    font-weight:20px;
+
+}
+.roll{
+      font-size:30px;
+    color:black;
+    font-weight:20px;
+
+
+}
+.group{
+      font-size:30px;
+    color:black;
+    font-weight:20px;
+
+}
+.dob{
+     font-size:30px;
+    color:black;
+    font-weight:20px;
+}
+.borders{
+    margin: 100px;
+    padding:20px;
+    border: 10px solid gray;
+}
